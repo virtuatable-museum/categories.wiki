@@ -7,7 +7,7 @@ This service handle CRUD actions about the categories of rights. A category of r
 Available routes
 
 * [Creation of a category](https://github.com/jdr-tools/categories/wiki/Creation-of-a-category)
-* Deletion of a category
+* Getting the list of categories
 * Obtaining a category's informations
 
 ## Useful pages
