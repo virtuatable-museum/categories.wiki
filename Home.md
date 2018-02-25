@@ -12,5 +12,5 @@ Available routes
 
 ## Useful pages
 
-* (Generic API errors)[https://github.com/jdr-tools/gateway/wiki/Generic-API-errors]
-* (Requests trivias)[https://github.com/jdr-tools/gateway/wiki/Requests-trivias]
+* [Generic API errors](https://github.com/jdr-tools/gateway/wiki/Generic-API-errors)
+* [Requests trivias](https://github.com/jdr-tools/gateway/wiki/Requests-trivias)
