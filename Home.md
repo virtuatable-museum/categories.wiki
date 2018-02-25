@@ -1,0 +1,16 @@
+# Rights categories service
+
+## Description
+
+This service handle CRUD actions about the categories of rights. A category of rights regroup several rights under a single unit (eg. all rights about accounts, all rights about campaigns, etc.)
+
+Available routes
+
+* Creation of a category
+* Deletion of a category
+* Obtaining a category's informations
+
+## Useful pages
+
+* (Generic API errors)[https://github.com/jdr-tools/gateway/wiki/Generic-API-errors]
+* (Requests trivias)[https://github.com/jdr-tools/gateway/wiki/Requests-trivias]
